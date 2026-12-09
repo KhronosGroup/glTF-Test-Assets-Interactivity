@@ -6,7 +6,7 @@
 
 ## Description
 
-Click at first on the ground plane to lock the angle, click again to select the strengh.
+Archery range with one push button whose label shows what it does: "LOCK AIM" stops the swinging bow at the current angle, "SHOOT!" releases the arrow at the current power, "WAIT..." while the arrow flies. Hit the target for HIT!, the gold center for BULLSEYE!; the bow reloads by itself. A Needle flag waves in the wind.
 
 ## License Information
 
